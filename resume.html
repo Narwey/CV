@@ -1,351 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mouad Imam - Software Developer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Benmbark Anouar">
+  <title>Benmbark Anouar — Data Engineer</title>
   <style>
-    body {
-      font-family: 'Times New Roman', serif;
-      max-width: 800px;
-      margin: 0 auto;
-      line-height: 1.4;
-      color: #000;
-      background-color: #fff;
-    }
-
-    .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
-    .header-left {
-      flex: 1;
-    }
-
-    .name {
-      font-size: 32px;
-      font-weight: bolder;
-    }
-
-    .contact-info {
-      font-size: 12px;
-      margin: 2px 0;
-      text-decoration: none;
-    }
-
-    .qr-code {
-      width: 80px;
-      height: 80px;
-    }
-
-    .summary {
-      font-size: 11px;
-      text-align: justify;
-      padding: 0 5px;
-    }
-
-    .section-title {
-      font-size: 14px;
-      font-weight: bold;
-      text-align: center;
-      margin: 8px 0 8px 0;
-      border-bottom: 1px solid #000;
-      padding-bottom: 2px;
-    }
-
-    .experience-item,
-    .project-item,
-    .education-item {
-      margin-bottom: 5px;
-    }
-
-    .company-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-    }
-
-    .company-name {
-      font-weight: bold;
-      font-size: 12px;
-    }
-
-    .location-date {
-      font-size: 11px;
-      text-align: right;
-    }
-
-    .position {
-      font-style: italic;
-      font-size: 12px;
-      margin-bottom: 6px;
-    }
-
-    .achievements {
-      font-size: 11px;
-      margin-top: 2px;
-      margin-bottom: 5px;
-      margin-left: 0;
-      padding-left: 0;
-    }
-
-    .achievements li {
-      margin-bottom: 2px;
-      list-style-type: disc;
-      margin-left: 16px;
-    }
-
-    .project-name {
-      font-weight: bold;
-      font-size: 12px;
-      margin-bottom: 5px;
-    }
-
-    .skills-section {
-      font-size: 11px;
-      margin: 14px 0;
-    }
-
-    .education-degree {
-      font-style: italic;
-      font-size: 12px;
-      margin-bottom: 5px;
-    }
-
-    .education-details {
-      font-size: 11px;
-    }
-
-    .link {
-      color: black;
-      text-decoration: none;
+    @page { size: A4; margin: 9mm 10.4mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 10.5pt/1.16 Arial, sans-serif; color: #141c30; }
+    header, .row { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+    header { align-items: flex-start; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1, h2 { color: #0046ae; }
+    h1 { font-size: 22pt; }
+    .role { font-size: 12pt; font-weight: bold; letter-spacing: .7pt; margin-left: 3pt; }
+    address { text-align: right; font-style: normal; }
+    address a { display: block; color: inherit; text-decoration: none; }
+    h2 { display: flex; align-items: center; gap: 7pt; font-size: 12pt; margin: 5.5pt 0 4pt; }
+    h2::after { content: ''; flex: 1; border-top: .6pt solid #3862da; }
+    h3 { font-size: inherit; }
+    .period { white-space: nowrap; }
+    article .period { font-style: italic; }
+    article + article { margin-top: 5pt; }
+    ul { list-style: none; padding: 0; }
+    li { position: relative; padding-left: 11pt; margin-top: 1.3pt; }
+    li::before { content: '◆'; position: absolute; left: 0; top: 3pt; font-size: 4pt; }
+    .profile { text-align: justify; }
+    @media screen { body { max-width: 210mm; margin: auto; padding: 9mm 10.4mm; } }
+    @media screen and (max-width: 600px) {
+      body { padding: 18px; }
+      header, .row { display: block; }
+      address { text-align: left; margin-top: 6pt; }
+      .period { white-space: normal; }
     }
   </style>
 </head>
-
 <body>
-  <div class="header">
-    <div class="header-left">
-      <div class="name">MOUAD IMAM</div>
-      <div class="contact-info">Full-Stack Engineer (Ruby on Rails & React) | PhD Candidate, Machine Learning</div>
-    </div>
-    <div>
-      <div class="contact-info">Website: <a class="link" href="https://immouad.com">immouad.com</a></div>
-      <div class="contact-info">Email: imam6mouad@gmail.com</div>
-      <div class="contact-info">Phone Number: +212 638684670</div>
-    </div>
-  </div>
-
-  <div class="summary">
-    Full-stack engineer with strong Ruby on Rails expertise, building production features in Rails and React.
-    Led a team of 3 as Tech Lead, making the architecture decisions and running code reviews while staying hands-on across the stack: Sidekiq automation, Hotwire/Stimulus, ActionCable, platform security (JWT, CORS, Kubernetes hardening), and performance tuning (N+1 elimination, caching).
-    Delivered across enterprise ERP, medical imaging, and a French B2B accounting SaaS reaching 3,200+ clients.
-    Also a PhD candidate applying reinforcement learning to real-time routing in urban transit.
-  </div>
-
-  <div class="section-title">Experience</div>
-
-  <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">Myunisoft (GeFi) - French accounting SaaS</div>
-        <div class="position">Full-Stack Engineer</div>
-      </div>
-      <div class="location-date">
-        Remote, France<br>
-        Jan. 2026 - Present
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Acted as the cross-team liaison on a multi-team initiative, serving as single point of contact for inbound issues and driving fixes across teams to unblock partner delivery.</li>
-      <li>Contributed to GeFi's addressing-identifier feature for France's RFE (Réforme Électronique) e-invoicing rollout, reaching 3,200+ clients on a French accounting SaaS.</li>
-      <li>Conducted a security audit across the SaaS and its Kubernetes cluster, shipping fixes to harden authentication, network policies, and service exposure.</li>
-      <li>Authored tenant-wide background jobs that automate business-contact enrichment from public company registries and migrate legacy data across all tenants, eliminating recurring manual ops.</li>
-      <li>Resolved systemic performance bottlenecks across the admin console, significantly cutting load times on workflows operations teams depend on daily.</li>
-    </ul>
-  </div>
-
-  <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">Timlead - Enterprise resource planning</div>
-        <div class="position">Tech Lead</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        Jul. 2024 - Dec. 2025<br>
-        (Part-time until May 2025)
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Led a team of 3 engineers as Tech Lead: made the architecture decisions, ran code reviews, and mentored the team on a platform that grew to 5,000+ field agents and up to 60,000 tickets.</li>
-      <li>Built a template-driven ticketing platform with workflows and conditional logic that cut template rollout time by ~50% while keeping field layouts consistent across projects and clients.</li>
-      <li>Delivered a React/Stimulus response editor with Word/PDF exports and entity mapping so agents capture structured data once and reuse it across web, API, and document outputs.</li>
-      <li>Implemented review and auto-review states with ActionCable notifications, map marker coloring, and SLA-aware visibility so ops teams see status changes as they happen.</li>
-      <li>Shipped offline-ready bundles that inline media and signatures, bypass conditional blockers safely, and keep validations consistent, letting field agents stay productive without connectivity.</li>
-      <li>Migrated the stack to Dockerized CI/CD with bin/dev hot reloads and overcommit hooks, shrinking builds from 15 to 4 minutes and smoothing steady Turbo/React delivery.</li>
-      <li>Built CSV/XLSX import and export with column analysis, mapping validation, and error surfacing, reducing support escalations during bulk ticket creation and reporting.</li>
-      <li>Automated dispatch scheduling using distance and workload scoring, added calendar and trajectory views, and supported 5,000+ field agents with assignments and 99% uptime.</li>
-      <li>Tightened permissions and template lifecycle controls—clone flows, site-scoped policies, attachment validation—so admins ship new workflows safely without exposing sensitive fields.</li>
-      <li>Instrumented ticket analytics for state counts, completion rates, and dispatch time, giving ops real-time signals and faster SLA triage.</li>
-      <li>Added offline JSON payloads for responses, inlining blobs so agents sync cleanly after reconnecting and preserving field validations.</li>
-    </ul>
-  </div>
-
-  <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">Radiology Information System (RIS) - Mibtech</div>
-        <div class="position">Software Developer</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        Feb. 2025 - May. 2025
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Integrated Orthanc as a PACS server and configured DICOM Modality Worklist (MWL) to automate exam scheduling from the RIS</li>
-      <li>Designed and optimized the database schema (PostgreSQL) for patients, modalities, imaging studies, rooms, and medical reports ensuring high data consistency and traceability</li>
-      <li>Implemented user role-based access control (RBAC) to secure patient data and enforce medical confidentiality regulations</li>
-      <li>Developed API endpoints to enable real-time synchronization between RIS and PACS systems using DICOM networking protocols (C-FIND, C-STORE)</li>
-      <li>Created intuitive user interfaces for patient registration, exam ordering, and report validation to improve workflow efficiency for radiology staff</li>
-      <li>Monitored system logs and DICOM communication events to detect, troubleshoot, and resolve integration errors between imaging devices and the platform</li>
-      <li>Wrote detailed technical documentation including workflow diagrams, deployment guidelines, and integration specifications for long-term maintainability</li>
-      <li>Collaborated with DevOps practices by containerizing RIS/PACS components using Docker and configuring services for reliable on-premise deployment</li>
-    </ul>
-  </div>
-
-  <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">Humaneo - Mibtech</div>
-        <div class="position">Software Developer</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        Aug. 2023 - May. 2025
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Added constraint-based rules to the employee scheduling module to avoid overlapping shifts, night-shift limits, and contractual violations</li>
-      <li>Reduced CI build duration by improving Docker layer caching and splitting unit/integration tests, which helped speed up deployments</li>
-      <li>Built notification emails for approvals, pending actions, and onboarding steps to make sure HR and managers respond on time</li>
-      <li>Developed a simple internal training space where employees can watch videos, answer quizzes, and track their completion status</li>
-      <li>Refactored parts of the employee management module to simplify data updates and avoid duplicate information across departments</li>
-      <li>Worked closely with HR staff to adapt rules (leave approvals, contract renewal alerts…) directly into the workflows</li>
-      <li>Improved system reliability by adding input validations and clearer error handling on critical forms (contracts, leave requests…)</li>
-      <li>Wrote technical notes and usage guidelines so that onboarding new devs and HR users became easier</li>
-    </ul>
-  </div>
-
-  <div class="section-title">Projects</div>
-  <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">ProdLoger - Intelligent Log Management Platform</div>
-        <div class="position">Academic Project - Master's Thesis (FSAC)</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        Feb. 2025 - Jul. 2025
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Developed a real-time log monitoring and anomaly detection system powered by a BiLSTM deep learning model</li>
-      <li>Handled ≈120K logs/sec with 82.76% precision and 93.31% recall during performance tests</li>
-      <li>Implemented core services in Rust to improve throughput and reduce inference latency</li>
-      <li>Used Elasticsearch for indexed log storage and PostgreSQL for persistent metadata</li>
-      <li>Designed a preprocessing pipeline and tuned thresholds to reduce false positives and improve alert consistency</li>
-      <li>Built dashboards in Grafana and collected metrics with Prometheus to monitor latency, throughput, and alert activity</li>
-      <li>Containerized components (collector, inference engine, monitoring) with Docker for easier scaling</li>
-      <li>Automated load tests with GitHub Actions to detect performance regressions before deployment</li>
-      <li>Proposed future improvements including Transformer-based models and automated hyperparameter tuning</li>
-    </ul>
-  </div>
-    <div class="experience-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">Mangel - Online Reading Platform</div>
-        <div class="position">Personal Project</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        Feb. 2024 - Jun. 2024
-      </div>
-    </div>
-    <ul class="achievements">
-      <li>Built a web application for browsing and reading manga/novels using a Ruby on Rails backend and a React front-end</li>
-      <li>Designed REST API endpoints for chapters, reading progress, user libraries, and content discovery</li>
-      <li>Handled image and chapter delivery with optimized pagination to ensure smooth reading experience on web</li>
-      <li>Implemented user authentication and favorites management so users can track their ongoing series</li>
-      <li>Stored manga metadata and chapter files in PostgreSQL with structured indexing to speed up queries</li>
-      <li>Deployed the platform on Kubernetes and configured secrets and environment keys for secure runtime setup</li>
-      <li>Used Docker to containerize both backend and frontend for consistent local and cloud environments</li>
-      <li>Added loading states, infinite scrolling, and prefetching logic in React to improve perceived performance</li>
-      <li>Set up basic monitoring and logs to track errors and performance for future improvements</li>
-    </ul>
-  </div>
-
-  <div class="section-title">Skills</div>
-  <div class="skills-section">
-    <strong>Programming Languages:</strong> Ruby, JavaScript/TypeScript, Python, PHP, Rust, SQL, Bash<br>
-    <strong>Frontend:</strong> React, Stimulus.js, Next.js, Tailwind CSS, Hotwire, Axios<br>
-    <strong>Backend & APIs:</strong> Ruby on Rails, Node.js, Express, NestJS, Laravel, Sidekiq, WebSockets, REST, JWT<br>
-    <strong>Databases & Storage:</strong> PostgreSQL, MySQL, MongoDB, Redis, Firebase, Elasticsearch<br>
-    <strong>Cloud & DevOps:</strong> Docker, Kubernetes, CI/CD, GitHub Actions, Google Cloud, AWS, Vercel, Dokku<br>
-    <strong>Monitoring & Observability:</strong> Sentry, Prometheus, Grafana, ClickHouse, Amplitude<br>
-    <strong>Testing & QA:</strong> RSpec, Capybara, Jest, Cypress, Postman<br>
-    <strong>Data & AI:</strong> TensorFlow/PyTorch (NLP), Model Training & Evaluation, Vector Search<br>
-    <strong>Medical Tech Standards:</strong> DICOM, PACS, Orthanc, Modality Worklist (MWL)<br>
-    <strong>Tools & Collaboration:</strong> Git, Docker Compose, Figma, Trello, Jira, Notion, Linux
-  </div>
-
-  <div class="section-title">Education</div>
-
-  <div class="education-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">University of Hassan II, Casablanca</div>
-        <div class="education-degree">PhD candidate in Machine Learning (Reinforcement Learning & Multi-Agent Systems)</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        2025 - Present
-      </div>
-    </div>
-    <div class="education-details">Research: multi-agent reinforcement learning for real-time passenger routing in multimodal urban transit (bus, tram, BRT, taxi).</div>
-  </div>
-
-  <div class="education-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">University of Hassan II, Casablanca</div>
-        <div class="education-degree">Master's in Big Data & Cloud Computing</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        2023 - 2025
-      </div>
-    </div>
-  </div>
-
-  <div class="education-item">
-    <div class="company-header">
-      <div>
-        <div class="company-name">University of Hassan II, Casablanca</div>
-        <div class="education-degree">Bachelor's in Computer Science</div>
-      </div>
-      <div class="location-date">
-        Morocco<br>
-        2020 - 2023
-      </div>
-    </div>
-  </div>
-
+  <header>
+    <div><h1>BENMBARK ANOUAR</h1><p class="role">DATA ENGINEER</p></div>
+    <address>
+      <a href="mailto:Benmbark.anouar@gmail.com">Benmbark.anouar@gmail.com</a>
+      <a href="https://github.com/Narwey">github.com/Narwey</a>
+      <a href="tel:+212617982710">+212 617-982710</a>
+    </address>
+  </header>
+  <section>
+    <h2>PROFILE</h2>
+    <p class="profile">Data Engineer certifié Microsoft Fabric et diplômé d’un Master Big Data &amp; Cloud Computing. Spécialisé dans la conception de pipelines de données, les architectures Lakehouse Medallion et la modélisation analytique. Expérience pratique avec Microsoft Fabric, GCP, PySpark, SQL et les API REST/OData. Capable de prendre en charge un flux data de bout en bout, de l&#x27;ingestion et la transformation jusqu&#x27;aux contrôles qualité et à la restitution analytique. Disponible immédiatement pour un CDI à Casablanca, en hybride ou à distance.</p>
+  </section>
+  <section>
+    <h2>EXPÉRIENCES PROFESSIONNELLES</h2>
+    <article>
+      <div class="row"><h3>BEYOND 64 - ACADEMY MANAGER &amp; DATA ENGINEER</h3><span class="period">Juillet 2026 – Présent</span></div>
+      <ul>
+        <li><strong>Pipeline OCR / LLM :</strong> Conception d&#x27;une chaîne de digitalisation de fiches d&#x27;évaluation papier combinant OCR/Vision, LLM, validation et stockage afin de produire des données analytiques exploitables.</li>
+        <li><strong>Data Modeling :</strong> Modélisation de 4 domaines métier — Students, Sessions, Evaluations et Observations — pour assurer la traçabilité des séances et l&#x27;historisation de la progression des apprenants.</li>
+        <li><strong>Architecture Medallion :</strong> Structuration des données en couches Bronze, Silver et Gold afin de séparer les données brutes, les données nettoyées/validées et les données prêtes pour l&#x27;analyse.</li>
+      </ul>
+    </article>
+    <article>
+      <div class="row"><h3>ANFA SOLUTIONS - DATA ENGINEER / ANALYST</h3><span class="period">Mars 2026 – Juin 2026</span></div>
+      <ul>
+        <li><strong>Architecture Lakehouse :</strong> Conception et déploiement d&#x27;une architecture Medallion complète sur Microsoft Fabric, intégrant 6 entités Microsoft Dynamics 365 Business Central via API REST OData v4 pour un opérateur logistique 3PL.</li>
+        <li><strong>Ingestion incrémentale :</strong> Mise en place d&#x27;une synchronisation par Watermark basée sur lastModifiedDateTime afin d&#x27;éviter les rechargements complets en l&#x27;absence de CDC SQL natif.</li>
+        <li><strong>Modélisation &amp; BI :</strong> Modélisation de la couche Gold en Star Schema et alimentation d&#x27;un dashboard Power BI de 7 pages en mode Direct Lake pour le suivi de la capacité et de la facturation.</li>
+      </ul>
+    </article>
+    <article>
+      <div class="row"><h3>TIMLEAD - DATA ENGINEER | Casablanca (Hybride)</h3><span class="period">Août 2025 – Janv. 2026</span></div>
+      <ul>
+        <li><strong>Extraction &amp; Qualité des données :</strong> Extraction, nettoyage et structuration des données opérationnelles issues de la plateforme SaaS de gestion d’interventions télécoms afin de garantir leur qualité et leur exploitabilité analytique.</li>
+        <li><strong>Business Intelligence :</strong> Conception de tableaux de bord décisionnels pour le suivi en temps réel des tickets, de la performance des techniciens, du respect des SLA et des interventions terrain.</li>
+        <li><strong>Automatisation &amp; Reporting :</strong> Automatisation des traitements de données et centralisation du reporting opérationnel en collaboration avec les équipes métiers (Agile) pour identifier les goulets d’étranglement et optimiser l’allocation des ressources.</li>
+      </ul>
+    </article>
+  </section>
+  <section>
+    <h2>PROJETS ACADÉMIQUES</h2>
+    <p><strong>Pipeline Data sur GCP</strong> — Conception d&#x27;une solution centralisant les logs des machines et serveurs universitaires pour faciliter le suivi de l&#x27;infrastructure. Stockage dans Cloud Storage, traitement via Dataflow, analyse dans BigQuery et visualisation dans Looker Studio, avec orchestration Python et Cloud Functions.</p>
+  </section>
+  <section>
+    <h2>COMPÉTENCES TECHNIQUES</h2>
+      <ul>
+        <li><strong>Langages :</strong> Python (PySpark, Pandas, NumPy) ; SQL (PostgreSQL, MySQL, SQL Server, T-SQL).</li>
+        <li><strong>Cloud &amp; Data Platforms :</strong> Microsoft Fabric (Lakehouse, Notebooks, Dataflow Gen2, Semantic Model, Direct Lake) ; Delta Lake ; Google Cloud Platform (BigQuery, Dataflow, Cloud Storage, Cloud Functions).</li>
+        <li><strong>Big Data &amp; Processing :</strong> Apache Spark (PySpark, Spark SQL) ; Apache Airflow, Apache Kafka, Hadoop, Hive.</li>
+        <li><strong>Data Modeling &amp; BI :</strong> Modélisation dimensionnelle Star Schema ; Architecture Medallion (Bronze / Silver / Gold) ; Power BI / DAX ; REST API, OData v4, synchronisation incrémentale par Watermark.</li>
+        <li><strong>DevOps &amp; Tooling :</strong> Docker, GitHub Actions, GitLab CI/CD, Git.</li>
+      </ul>
+  </section>
+  <section>
+    <h2>FORMATIONS</h2>
+    <div class="row"><p><strong>Master Big Data &amp; Cloud Computing</strong> — FSAC, Université Hassan II</p><span class="period">Octobre 2024 – Septembre 2026</span></div>
+    <div class="row"><p><strong>Licence en Informatique Décisionnelle</strong> — FSAC, Université Hassan II</p><span class="period">Octobre 2020 – Juin 2023</span></div>
+  </section>
+  <section>
+    <h2>CERTIFICATIONS</h2>
+    <p><strong>Microsoft Certified: Fabric Data Engineer Associate | Credential ID: FADOC84A3BD3EC</strong></p>
+  </section>
+  <section>
+    <h2>LANGUES &amp; ACTIVITÉS</h2>
+    <p><strong>Langues :</strong> Arabe (langue maternelle) ; Français (B2) ; Anglais (B2).</p>
+    <p><strong>Savoir-être :</strong> Esprit d&#x27;analyse, autonomie, rigueur, communication technique.</p>
+    <p><strong>Activités :</strong> Vice-président du Club d&#x27;Échecs — Joueur classé 1878 FIDE.</p>
+  </section>
 </body>
-
 </html>
